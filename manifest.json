@@ -1,18 +1,18 @@
 {
- "bundleVersion": "2026-12-01.2",
+ "bundleVersion": "2026-12-01.3",
  "date": "2026-12-01",
- "file": "jarvis-data-bundle-2026-12-01.2.zip",
- "sha256": "b505514fa31e56e24bf6816dc6d5e0f7e1f81e5aa6ed83bf9f0de50a839f6588",
- "sizeBytes": 327651752,
- "bundleUrl": "https://github.com/advkashifaslamjat1354/jarvis-data/releases/download/data-latest/jarvis-data-bundle-2026-12-01.2.zip",
+ "file": "jarvis-data-bundle-2026-12-01.3.zip",
+ "sha256": "ab683ebff4830e16d2a21989a9c5c397a2469335dbc6d1af1f0868747d944c27",
+ "sizeBytes": 343996446,
+ "bundleUrl": "https://github.com/advkashifaslamjat1354/jarvis-data/releases/download/data-latest/jarvis-data-bundle-2026-12-01.3.zip",
  "counts": {
   "judgements": 59,
   "pdfs": 50,
   "learning": 164,
-  "scenesReady": 55,
+  "scenesReady": 58,
   "stories": 30,
   "causeListDays": 31,
-  "causeEntries": 4699,
+  "causeEntries": 4924,
   "myCases": 16
  }
 }
