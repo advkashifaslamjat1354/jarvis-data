@@ -1,10 +1,10 @@
 {
- "bundleVersion": "2026-12-05.3",
- "date": "2026-12-05",
- "file": "jarvis-data-bundle-2026-12-05.3.zip",
- "sha256": "6cf5544fb77480b0118351c53004d1151d2ca379bc6f5b2553cf780010d2e71e",
- "sizeBytes": 380958392,
- "bundleUrl": "https://github.com/advkashifaslamjat1354/jarvis-data/releases/download/data-latest/jarvis-data-bundle-2026-12-05.3.zip",
+ "bundleVersion": "2026-12-06",
+ "date": "2026-12-06",
+ "file": "jarvis-data-bundle-2026-12-06.zip",
+ "sha256": "88a8a88a97e66b9d19e9f8eef9c31691d5ecc85ed2d7f54952d5546ae5cc4224",
+ "sizeBytes": 380959639,
+ "bundleUrl": "https://github.com/advkashifaslamjat1354/jarvis-data/releases/download/data-latest/jarvis-data-bundle-2026-12-06.zip",
  "counts": {
   "judgements": 59,
   "pdfs": 50,
